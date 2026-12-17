@@ -4,10 +4,12 @@ Plateforme SaaS de vente en ligne pour les coopératives d'artisans marocains.
 Projet fil rouge du module M114 · Développement web et génie logiciel (INNIA, Settat).
 
 
+## Auteur
 
 | Nom | Compte GitHub |
-|---|---|---|
-| KHALID HAMOUCHI  | @khalidhamouchi |
+| --- | --- |
+| Khalid Hamouchi | [@khalidhamouchi](https://github.com/khalidhamouchi) |
+
 ## Installer le projet
 
 ```bash
@@ -39,8 +41,8 @@ IA.md          journal d'utilisation de l'IA
 ## Avancement
 
 - [x] TP1 · Environnement et Git
-- [ ] TP2 · Modèle objet
-- [ ] TP3 · Héritage et interfaces
+- [x] TP2 · Modèle objet
+- [x] TP3 · Héritage et interfaces
 - [ ] TP4 · Structures linéaires
 - [ ] TP5 · Arbres et complexité
 - [ ] TP6 · Tests et qualité
